@@ -148,6 +148,6 @@ if (typeof dv !== "undefined") {
 
 ```
 
-データ提供：[Last.fm](https://www.last.fm/) / [powered by AudioScrobbler](https://www.last.fm/)（個人利用）
+履歴データ：[Spotify](https://www.spotify.com/) / [Last.fm](https://www.last.fm/)（個人利用）
 
 ジャンル・照合情報：[MusicBrainz](https://musicbrainz.org/) / 補助データ：[CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)

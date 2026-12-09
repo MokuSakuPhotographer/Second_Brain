@@ -12,4 +12,6 @@ source_urls:
 
 ## 検討している理由
 
-[[富士フイルム instax mini Evo 2|instax mini Evo 2]]を保護するため。専用ケースの実売価格は未確認。
+[[富士フイルム instax mini Evo 2|instax mini Evo 2]]を保護するため。
+
+参考掲載価格は4,950円。掲載時点では在庫なし（2026-12-06確認、JAN 4547410589283）。 [トキワカメラ Yahoo!店](https://store.shopping.yahoo.co.jp/tokutokutokiwa/4547410589283.html)

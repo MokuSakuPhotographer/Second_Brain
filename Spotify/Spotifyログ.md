@@ -13,4 +13,4 @@ dv.table(["日付", "再生回数", "推定楽曲時間", "日別ログ"], pages
 }));
 ```
 
-データ提供：[Last.fm](https://www.last.fm/) / [powered by AudioScrobbler](https://www.last.fm/)（個人利用）
+履歴データ：[Spotify](https://www.spotify.com/) / [Last.fm](https://www.last.fm/)（個人利用）
