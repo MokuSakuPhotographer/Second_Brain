@@ -7,9 +7,11 @@ published: 2026-12-11
 created: 2026-12-11
 description: "「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補【レビュー】 https://forest.watch.impress.co.jp/docs/review/2163895.html…"
 aliases:
-sort_yomi:
+  - 'Arke（窓の杜の投稿）'
+sort_yomi: 'ぽすとばいまどのもりおんえっくす'
 tags:
   - "bookmark"
+  - '技術/ソフトウェア'
 ---
 「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補【レビュー】 https://forest.watch.impress.co.jp/docs/review/2163895.html…
 

@@ -1,21 +1,29 @@
 {
-  "last_run_at": "2026-12-11T04:59:42.2472253+09:00",
+  "last_run_at": "2026-12-12T04:56:01.1667077+09:00",
   "status": "success",
   "next_run_at": "2026-12-12T05:00:00.0000000+09:00",
-  "unprocessed_count": 0,
-  "unprocessed_files": [],
-  "processed_count": 3,
+  "unprocessed_count": 5,
+  "unprocessed_files": [
+    "00_Inbox/PF-31-llama.cppがついに「1.0」に 自宅PCでAIを動かす土台が安定版へ、VRAMの目安と始め方 AIひもとき.md",
+    "00_Inbox/PF-42-Godox V1 MID TTL リチウムイオン式丸型ヘッドカメラフラッシュ - Sony用.md",
+    "00_Inbox/PF-8-ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に - 窓の杜.md",
+    "00_Inbox/PF-95-回復力のタペストリー‛：ナイジェリアの歩み.md",
+    "00_Inbox/回復力のタペストリー‛：ナイジェリアの歩み.md"
+  ],
+  "processed_count": 1,
   "processed_files": [
-    "09_ナレッジベース/PF-31-llama.cppがついに「1.0」に 自宅PCでAIを動かす土台が安定版へ、VRAMの目安と始め方 AIひもとき.md",
-    "09_ナレッジベース/PF-42-Godox V1 MID TTL リチウムイオン式丸型ヘッドカメラフラッシュ - Sony用.md",
-    "09_ナレッジベース/PF-8-ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に - 窓の杜.md"
+    "09_ナレッジベース/ブックマーク/Post by @madonomori on X.md"
   ],
   "error_count": 0,
   "errors": [],
   "warnings": [
-    "記事の出典・仕様には確認が必要なため status: review。Godoxの元記事は閲覧できませんでした。",
-    "Dataviewの参照条件はファイル上で照合。Obsidianでの画面表示とOneDrive反映は未確認。"
+    "00_Inbox/PF-31-llama.cppがついに「1.0」に 自宅PCでAIを動かす土台が安定版へ、VRAMの目安と始め方 AIひもとき.md — 整理済みの同名ノートと本文一致",
+    "00_Inbox/PF-42-Godox V1 MID TTL リチウムイオン式丸型ヘッドカメラフラッシュ - Sony用.md — 整理済みの同名ノートと本文一致",
+    "00_Inbox/PF-8-ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に - 窓の杜.md — 整理済みの同名ノートと本文一致",
+    "00_Inbox/PF-95-回復力のタペストリー‛：ナイジェリアの歩み.md — 同じ出典の2版があり、タイトルと本文の主題が異なる。元資料は確認できず",
+    "00_Inbox/回復力のタペストリー‛：ナイジェリアの歩み.md — 同じ出典の2版があり、タイトルと本文の主題が異なる。元資料は確認できず",
+    "Arkeの元記事、既存著者リンクのリンク先、Obsidianの画面表示、OneDriveのクラウド反映は未確認。Dataviewの参照条件はファイルで確認。"
   ],
-  "duration_seconds": 164.85,
-  "vault_note_count": 870
+  "duration_seconds": 150.4,
+  "vault_note_count": 878
 }
