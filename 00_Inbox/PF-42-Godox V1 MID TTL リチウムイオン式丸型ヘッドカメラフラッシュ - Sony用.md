@@ -1,6 +1,8 @@
 ---
 created: 2026-12-10
-tags: [personal-intelligence-feed]
+tags:
+  - personal-intelligence-feed
+  - bookmark
 ---
 
 # Godox V1 MID TTL リチウムイオン式丸型ヘッドカメラフラッシュ - Sony用

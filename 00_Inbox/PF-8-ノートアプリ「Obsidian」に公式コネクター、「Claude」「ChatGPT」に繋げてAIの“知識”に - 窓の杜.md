@@ -1,6 +1,8 @@
 ---
 created: 2026-12-10
-tags: [personal-intelligence-feed]
+tags:
+  - personal-intelligence-feed
+  - bookmark
 ---
 
 # ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に - 窓の杜

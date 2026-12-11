@@ -1,6 +1,8 @@
 ---
 created: 2026-12-10
-tags: [personal-intelligence-feed]
+tags:
+  - personal-intelligence-feed
+  - bookmark
 ---
 
 # llama.cppがついに「1.0」に　自宅PCでAIを動かす土台が安定版へ、VRAMの目安と始め方 | AIひもとき
