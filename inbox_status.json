@@ -1,16 +1,19 @@
 {
-  "last_run_at": "2026-12-16T05:01:17.754+09:00",
+  "last_run_at": "2026-12-22T05:03:45.7249318+09:00",
   "status": "success",
-  "next_run_at": "2026-12-17T05:00:00.000+09:00",
-  "unprocessed_count": 0,
-  "unprocessed_files": [],
+  "next_run_at": "2026-12-23T05:00:00.0000000+09:00",
+  "unprocessed_count": 1,
+  "unprocessed_files": [
+    "00_Inbox/アイデアメモ｜Feedlyを活用したニュース収集の効率化.md"
+  ],
   "processed_count": 0,
   "processed_files": [],
   "error_count": 0,
   "errors": [],
   "warnings": [
-    "Obsidianの画面表示とOneDriveのクラウド反映は未確認。"
+    "Feedly案はPersonal Hub専用の構想メモ。対応する既存フォルダが見つからず保留。新規フォルダ候補は Personal Hub。",
+    "購入検討品一覧のDataview参照条件はファイル上で照合。Obsidian画面とOneDriveのクラウド反映は未確認。"
   ],
-  "duration_seconds": 59,
-  "vault_note_count": 900
+  "duration_seconds": 73.957,
+  "vault_note_count": 924
 }
